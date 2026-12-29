@@ -16,8 +16,13 @@
       type="font/woff2"
       crossorigin
     />
-    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="style.css?v=hero1" />
     <script src="site.js" defer></script>
+    <style>
+      .hero-greeting { font: 600 1.25rem/1.75rem var(--title); letter-spacing: -0.025em; color: var(--ink); margin-top: 1.5rem; }
+      .hero-greeting + h1 { margin-top: .75rem; font-size: clamp(2rem, 3.5vw, 3rem); line-height: 1.15; }
+      @media (max-width: 30rem) { .hero-greeting { font-size: 1.125rem; } }
+    </style>
   </head>
   <body>
     <header>
@@ -143,11 +148,9 @@
         <div class="hero">
           <div>
             <p class="pill">AI &nbsp;|&nbsp; Product &nbsp;|&nbsp; Strategy</p>
-            <h1>Hi, I'm <em>Pranjal</em> 👋</h1>
-            <p class="hero-copy">
-              I started as a mechanical engineer, spent years turning data into decisions for clients, and now
-              build AI products as an independent product manager.
-            </p>
+            <p class="hero-greeting">Hi, I'm Pranjal 👋</p>
+            <h1>I turn complex problems into AI products that make a difference.</h1>
+            <p class="hero-copy">An analytics professional turned self-taught AI Product Manager, driven by curiosity and a passion for building meaningful products.</p>
             <div class="actions">
               <a class="btn primary" href="docs/Pranjal-Deshmukh-Resume.pdf" download
                 ><svg
