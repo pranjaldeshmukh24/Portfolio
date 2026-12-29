@@ -35,7 +35,7 @@ main > #career-highlights { padding-top: 19px; }
 main > #career-highlights { padding-bottom: 19px; }
 main > #how-i-work { padding-top: 19px; }
 </style>
-</head>
+<style>#how-i-work {display:block;} #how-i-work > div:first-child {width:100%;max-width:none;} #how-i-work p.large {max-width:none;} #how-i-work .principles {margin-top:1.5rem;grid-template-columns:repeat(4,minmax(0,1fr));align-items:start;} #how-i-work .principle {height:auto;min-height:9rem;} @media(max-width:700px){#how-i-work .principles{grid-template-columns:repeat(2,minmax(0,1fr));}} </style></head>
   <body>
     <header>
       <div class="wrap">
@@ -214,146 +214,7 @@ main > #how-i-work { padding-top: 19px; }
           </div>
         </dl>
       </section>
-      <section id="how-i-work">
-        <div>
-          <h2>How I work</h2>
-          <p class="large">
-            Whether I’m testing an AI assistant or working out why a sales bonus changed, I come back to these four
-            habits.
-          </p>
-        </div>
-        <div class="principles">
-          <button class="principle tone0" data-flip aria-expanded="false" aria-controls="p-0">
-            <svg
-              class="art plus"
-              aria-hidden="true"
-              width="24"
-              height="24"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-              stroke-width="1.8"
-            >
-              <path d="M6 12h12M12 6v12" /></svg
-            ><svg
-              class="art ask"
-              aria-hidden="true"
-              width="24"
-              height="24"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-              stroke-width="1.8"
-            >
-              <path d="M21 12a9 9 0 1 0-16.4 5L3 21l4.6-1.4A9 9 0 0 0 21 12Z" />
-              <path d="M9.5 9a2.5 2.5 0 1 1 4 2L12 12v1m0 3h.01" /></svg
-            ><strong>Ask for the last example.</strong
-            ><span hidden id="p-0"
-              >“Walk me through the last time this happened” usually tells me more than a feature request.</span
-            ></button
-          ><button class="principle tone1" data-flip aria-expanded="false" aria-controls="p-1">
-            <svg
-              class="art plus"
-              aria-hidden="true"
-              width="24"
-              height="24"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-              stroke-width="1.8"
-            >
-              <path d="M6 12h12M12 6v12" /></svg
-            ><svg
-              class="art layers"
-              aria-hidden="true"
-              width="24"
-              height="24"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-              stroke-width="1.8"
-            >
-              <path d="m2 7 10-5 10 5-10 5zM2 12l10 5 10-5M2 17l10 5 10-5" /></svg
-            ><strong>Try the simplest fix.</strong
-            ><span hidden id="p-1"
-              >If a calculator can tell a rep what they’ll earn at 110% of target, I’ll start there.</span
-            ></button
-          ><button class="principle tone2" data-flip aria-expanded="false" aria-controls="p-2">
-            <svg
-              class="art plus"
-              aria-hidden="true"
-              width="24"
-              height="24"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-              stroke-width="1.8"
-            >
-              <path d="M6 12h12M12 6v12" /></svg
-            ><svg
-              class="art chart"
-              aria-hidden="true"
-              width="24"
-              height="24"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-              stroke-width="1.8"
-            >
-              <path d="M3 3v18h18M7 17v-3m5 3v-5m5 5V9M6 9l4-4 4 2 6-5" /></svg
-            ><strong>Look at the misses.</strong
-            ><span hidden id="p-2"
-              >My AI judge agreed with 35 of 40 labels. It missed all five failures. That changed how I used
-              it.</span
-            ></button
-          ><button class="principle tone3" data-flip aria-expanded="false" aria-controls="p-3">
-            <svg
-              class="art plus"
-              aria-hidden="true"
-              width="24"
-              height="24"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-              stroke-width="1.8"
-            >
-              <path d="M6 12h12M12 6v12" /></svg
-            ><svg
-              class="art people"
-              aria-hidden="true"
-              width="24"
-              height="24"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-              stroke-width="1.8"
-            >
-              <circle cx="9" cy="8" r="4" />
-              <path d="M2 21v-2a6 5 0 0 1 6-5h2a6 5 0 0 1 6 5v2m1-17a4 4 0 0 1 0 8m2 3q3 1 3 6" /></svg
-            ><strong>Make the handover count.</strong
-            ><span hidden id="p-3"
-              >I share the test cases, the assumptions and the exceptions so the next person can make a good
-              call.</span
-            >
-          </button>
-        </div>
-      </section>
+      <section id="how-i-work"><div><h2>How I work</h2><p class="large">Whether I am testing an AI assistant or writing a Medium document at 2 a.m. These are the principles I come back to.</p></div><div class="principles"><button class="principle tone0" data-flip aria-expanded="false" aria-controls="p-0"><svg class="art plus" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M6 12h12M12 6v12"/></svg><svg class="art topic-icon" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M3 3v18h18M7 17v-3m5 3v-5m5 5V9M6 9l4-4 4 2 6-5"/></svg><strong>Let the data lead</strong><span hidden id="p-0">Every product story starts with evidence, not assumptions.</span></button><button class="principle tone1" data-flip aria-expanded="false" aria-controls="p-1"><svg class="art plus" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M6 12h12M12 6v12"/></svg><svg class="art topic-icon" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M4 4h16v12H9l-5 4V4M8 8h8M8 12h5"/></svg><strong>Translate, don't simplify</strong><span hidden id="p-1">I make complex AI understandable without dumbing it down.</span></button><button class="principle tone2" data-flip aria-expanded="false" aria-controls="p-2"><svg class="art plus" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M6 12h12M12 6v12"/></svg><svg class="art topic-icon" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M13 2 3 14h8l-1 8 11-12h-8z"/></svg><strong>Ship and learn fast</strong><span hidden id="p-2">Put work out there, measure and iterate.</span></button><button class="principle tone3" data-flip aria-expanded="false" aria-controls="p-3"><svg class="art plus" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M6 12h12M12 6v12"/></svg><svg class="art topic-icon" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M12 21v-9m-4 4 4-4 4 4M3 21v-3a4 4 0 0 1 4-4m14 7v-3a4 4 0 0 0-4-4 M12 3a4 4 0 1 0 0 8 4 4 0 0 0 0-8"/></svg><strong>Lift as you climb</strong><span hidden id="p-3">Give back to the community that helped you grow.</span></button></div></section>
       <section id="my-journey" aria-labelledby="my-journey-title">
         <p class="eyebrow">My Work</p>
         <h2 id="my-journey-title">My Journey</h2>
