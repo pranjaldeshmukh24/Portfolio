@@ -156,8 +156,7 @@ header {
   z-index: 5;
   top: 0;
   border-bottom: var(--border);
-  background: #000000;
-  color: #FFFFFF;
+  background: #FFFFFF;
   backdrop-filter: blur(12px);
 }
 header .wrap {
@@ -1352,23 +1351,3 @@ footer .wrap {
   }
 }
 
-/* Header typography and neutral palette */
-header .brand { font-size: 1.5rem; line-height: 1.85rem; color: #fff; white-space: nowrap; }
-header nav { font-size: 1rem; line-height: 1.5rem; color: #fff; }
-header .nav-item { font-size: inherit; }
-header nav a:hover, header nav a[aria-current], header .submenu-trigger:hover, header .submenu-trigger[aria-expanded="true"], header .menu:hover { color: #fff; background: #303030; }
-header .submenu-trigger svg { width: 1rem; height: 1rem; }
-header .submenu { background: #171717; color: #fff; border-color: #444; }
-header nav.open { background: #000; }
-header :focus-visible { outline-color: #fff; }
-@media (min-width: 55.001rem) and (max-width: 69rem) {
-  header .wrap { gap: .5rem; }
-  header nav { gap: 0; }
-  header .nav-item > a { padding-inline: .4rem; }
-}
-@media (max-width: 32rem) {
-  header .brand { font-size: 1.375rem; }
-  header .nav-item > a { padding-inline: .2rem; }
-  header .submenu-trigger { padding-inline: .25rem; }
-  main [id], main > section { scroll-margin-top: 9rem; }
-}
